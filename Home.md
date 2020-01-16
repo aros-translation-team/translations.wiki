@@ -15,8 +15,8 @@ AROS is distributed on various filesystems, which unfortunately causes problems 
 
 e.g.
 
-norwegian.ct             - ISO-8859-1 encoded
-norwegian_iso-8859-15.ct - ISO-8859-15 encoded viariety of the language.
+|norwegian.ct             | ISO-8859-1 encoded|
+|norwegian_iso-8859-15.ct | ISO-8859-15 encoded viariety of the language.|
 
 Encodings
 ---------
