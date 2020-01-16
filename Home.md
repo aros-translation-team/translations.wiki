@@ -48,33 +48,33 @@ encodings to ensure files are properly handled on github, and in the AROS build 
 |swedish.ct           |encoding = ISO-8859-1|
 |||
 |||
-|bosnian.ct           |encoding = ISO-8859-2
-croatian.ct          encoding = ISO-8859-2
-czech.ct             encoding = ISO-8859-2
-hungarian.ct         encoding = ISO-8859-2
-rumanian.ct          encoding = ISO-8859-2
-slovak.ct            encoding = ISO-8859-2
-slovene.ct           encoding = ISO-8859-2
-
-
-Polish language files are stored as ISO-8859-2 but used as AmigaPL
-polish.ct            encoding = ISO-8859-2
-
-
-maltese.ct           encoding = ISO-8859-3
-turkish.ct           encoding = ISO-8859-3
-
-
-estonian.ct          encoding = ISO-8859-4
-latvian.ct           encoding = ISO-8859-4
-lithuanian.ct        encoding = ISO-8859-4
-
-
-bulgarian.ct         encoding = ISO-8859-5
-macedonian.ct        encoding = ISO-8859-5
-serbian.ct           encoding = ISO-8859-5
-ukrainian.ct         encoding = ISO-8859-5
-
-
-Russian  language files are stored as WINDOWS-1251 but used as Amiga-1251
-russian.ct           encoding = WINDOWS-1251
+|bosnian.ct           |encoding = ISO-8859-2|
+|croatian.ct          |encoding = ISO-8859-2|
+|czech.ct             |encoding = ISO-8859-2|
+|hungarian.ct         |encoding = ISO-8859-2|
+|rumanian.ct          |encoding = ISO-8859-2|
+|slovak.ct            |encoding = ISO-8859-2|
+|slovene.ct           |encoding = ISO-8859-2|
+|||
+|||
+|Polish language files are stored as ISO-8859-2 but used as AmigaPL|
+|polish.ct            |encoding = ISO-8859-2|
+|||
+|||
+|maltese.ct           |encoding = ISO-8859-3|
+|turkish.ct           |encoding = ISO-8859-3|
+|||
+|||
+|estonian.ct          |encoding = ISO-8859-4|
+|latvian.ct           |encoding = ISO-8859-4|
+|lithuanian.ct        |encoding = ISO-8859-4|
+|||
+|||
+|bulgarian.ct         |encoding = ISO-8859-5|
+|macedonian.ct        |encoding = ISO-8859-5|
+|serbian.ct           |encoding = ISO-8859-5|
+|ukrainian.ct         |encoding = ISO-8859-5|
+|||
+|||
+|Russian  language files are stored as WINDOWS-1251 but used as Amiga-1251|
+|russian.ct           |encoding = WINDOWS-1251|
