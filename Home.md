@@ -26,27 +26,29 @@ Encodings
 AROS uses the default encodings AmigaOS used for its translations. Please only use characters available in those
 encodings to ensure files are properly handled on github, and in the AROS build system.
 
-*.cd                 default English (American) ISO-8859-1
-
-
-albanian.ct          encoding = ISO-8859-1
-catalan.ct           encoding = ISO-8859-1
-danish.ct            encoding = ISO-8859-1
-dutch.ct             encoding = ISO-8859-1
-faroese.ct           encoding = ISO-8859-1
-finnish.ct           encoding = ISO-8859-1
-french.ct            encoding = ISO-8859-1
-german.ct            encoding = ISO-8859-1
-irish.ct             encoding = ISO-8859-1
-icelandic.ct         encoding = ISO-8859-1
-italian.ct           encoding = ISO-8859-1
-norwegian.ct         encoding = ISO-8859-1
-portuguese.ct        encoding = ISO-8859-1
-spanish.ct           encoding = ISO-8859-1
-swedish.ct           encoding = ISO-8859-1
-
-
-bosnian.ct           encoding = ISO-8859-2
+| translation name        | encoding          |
+|-------------------------|-------------------|
+|*.cd                 |default English (American) ISO-8859-1|
+|||
+|||
+|albanian.ct          |encoding = ISO-8859-1|
+|catalan.ct           |encoding = ISO-8859-1|
+|danish.ct            |encoding = ISO-8859-1|
+|dutch.ct             |encoding = ISO-8859-1|
+|faroese.ct           |encoding = ISO-8859-1|
+|finnish.ct           |encoding = ISO-8859-1|
+|french.ct            |encoding = ISO-8859-1|
+|german.ct            |encoding = ISO-8859-1|
+|irish.ct             |encoding = ISO-8859-1|
+|icelandic.ct         |encoding = ISO-8859-1|
+|italian.ct           |encoding = ISO-8859-1|
+|norwegian.ct         |encoding = ISO-8859-1|
+|portuguese.ct        |encoding = ISO-8859-1|
+|spanish.ct           |encoding = ISO-8859-1|
+|swedish.ct           |encoding = ISO-8859-1|
+|||
+|||
+|bosnian.ct           |encoding = ISO-8859-2
 croatian.ct          encoding = ISO-8859-2
 czech.ct             encoding = ISO-8859-2
 hungarian.ct         encoding = ISO-8859-2
