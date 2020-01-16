@@ -28,7 +28,7 @@ encodings to ensure files are properly handled on github, and in the AROS build 
 
 | translation name        | encoding          |
 |-------------------------|-------------------|
-|*.cd                 |default English (American) ISO-8859-1|
+|*.cd                 |encoding = ISO-8859-1|
 |||
 |||
 |albanian.ct          |encoding = ISO-8859-1|
