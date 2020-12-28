@@ -62,7 +62,6 @@ encodings to ensure files are properly handled on github, and in the AROS build 
 |||
 |||
 |maltese.ct           |encoding = ISO-8859-3|
-|turkish.ct           |encoding = ISO-8859-3|
 |||
 |||
 |estonian.ct          |encoding = ISO-8859-4|
@@ -74,6 +73,9 @@ encodings to ensure files are properly handled on github, and in the AROS build 
 |macedonian.ct        |encoding = ISO-8859-5|
 |serbian.ct           |encoding = ISO-8859-5|
 |ukrainian.ct         |encoding = ISO-8859-5|
+|||
+|||
+|turkish.ct           |encoding = ISO-8859-9|
 |||
 |||
 |Russian  language files are stored as WINDOWS-1251 but used as Amiga-1251|
