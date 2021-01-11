@@ -10,7 +10,7 @@ If a catalog's version is highlighted it means:
 + n/a (catalog isn't available at all)
 + catalog has a lower version than the required version
 
-Created on UTC 2021-01-04 14:52:38.
+Created on UTC 2021-01-11 22:59:13.
 
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
 Module                                                      Required Version Catalan        Croatian       Czech          Danish         Dutch          Finnish        
@@ -39,7 +39,7 @@ workbench/utilities/MultiView/catalogs                      2                **n
 workbench/utilities/More/catalogs                           2                **n/a**        2              2              2              **n/a**        **1**          
 workbench/utilities/Installer/catalogs                      1                **n/a**        1              1              1              **n/a**        1              
 workbench/utilities/Clock/catalogs                          2                **n/a**        2              2              2              **n/a**        **n/a**        
-workbench/system/Wanderer/Catalogs                          3                **n/a**        **1**          3              **n/a**        **1**          **1**          
+workbench/system/Wanderer/Catalogs                          4                **n/a**        **1**          **3**          **n/a**        **1**          **1**          
 workbench/tools/SysExplorer/catalogs                        2                **n/a**        **n/a**        2              **n/a**        **n/a**        **n/a**        
 workbench/system/AboutAROS/catalogs                         2                **n/a**        **1**          2              **1**          **1**          **1**          
 workbench/tools/InstallAROS/catalogs                        2                **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
@@ -112,7 +112,7 @@ workbench/utilities/MultiView/catalogs                      2                2  
 workbench/utilities/More/catalogs                           2                2              2              **n/a**        **1**          **1**          2              
 workbench/utilities/Installer/catalogs                      1                1              1              1              1              1              1              
 workbench/utilities/Clock/catalogs                          2                2              2              **n/a**        2              2              2              
-workbench/system/Wanderer/Catalogs                          3                3              3              **n/a**        3              3              **1**          
+workbench/system/Wanderer/Catalogs                          4                **3**          **3**          **n/a**        **3**          4              **1**          
 workbench/tools/SysExplorer/catalogs                        2                2              2              **n/a**        **n/a**        2              2              
 workbench/system/AboutAROS/catalogs                         2                2              2              **n/a**        **1**          2              **1**          
 workbench/tools/InstallAROS/catalogs                        2                **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
@@ -164,28 +164,28 @@ Module                                                      Required Version Por
 workbench/libs/muimaster/catalogs                           1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
 arch/all-pc/acpitool/catalogs                               2                **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
 rom/dos/catalogs                                            **n/a**          **n/a**        1              **n/a**        1              1              **n/a**        
-rom/filesys/SFS/SFSdefrag/Catalogs                          1                **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
-rom/hidds/pci/pcitool/catalogs                              2                **n/a**        **n/a**        **n/a**        **1**          **n/a**        **n/a**        
+rom/filesys/SFS/SFSdefrag/Catalogs                          1                **n/a**        **n/a**        **n/a**        1              **n/a**        **n/a**        
+rom/hidds/pci/pcitool/catalogs                              2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
 rom/security/catalogs                                       **n/a**          1              1              **n/a**        1              **n/a**        **n/a**        
 rom/usb/trident/catalogs                                    2                **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
-workbench/c/LoadResource/catalogs                           2                **n/a**        2              **n/a**        **1**          **n/a**        **n/a**        
+workbench/c/LoadResource/catalogs                           2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/c/R/catalogs                                      2                **n/a**        2              **n/a**        **n/a**        **n/a**        **n/a**        
 workbench/classes/zune/aboutwindow/catalogs                 1                **n/a**        1              **n/a**        1              1              1              
 workbench/classes/zune/prefswindow/catalogs                 1                **n/a**        1              **n/a**        1              1              1              
-workbench/classes/zune/systemprefswindow/catalogs           2                **n/a**        2              **n/a**        **1**          **1**          2              
+workbench/classes/zune/systemprefswindow/catalogs           2                **n/a**        2              **n/a**        2              **1**          2              
 workbench/devs/diskimage/device/catalogs                    **n/a**          **n/a**        **n/a**        **n/a**        1              1              1              
 workbench/devs/diskimage/zune_gui/catalogs                  **n/a**          **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
-workbench/libs/asl/catalogs                                 2                **1**          2              **n/a**        **1**          **1**          **1**          
+workbench/libs/asl/catalogs                                 2                **1**          2              **n/a**        2              **1**          **1**          
 workbench/libs/identify/catalogs                            1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
 workbench/libs/identify/tools/catalogs                      1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
 workbench/libs/reqtools/catalogs                            39               39             39             39             39             39             **n/a**        
 workbench/devs/AHI/AHI/translations                         **n/a**          4              4              4              4              4              **n/a**        
 workbench/devs/AHI/Device/translations                      **n/a**          4              4              4              4              4              **n/a**        
-workbench/utilities/MultiView/catalogs                      2                **1**          2              **n/a**        **1**          **1**          **1**          
-workbench/utilities/More/catalogs                           2                **1**          2              **n/a**        **1**          **1**          2              
+workbench/utilities/MultiView/catalogs                      2                **1**          2              **n/a**        2              **1**          **1**          
+workbench/utilities/More/catalogs                           2                **1**          2              **n/a**        2              **1**          2              
 workbench/utilities/Installer/catalogs                      1                1              1              **n/a**        1              **n/a**        **n/a**        
 workbench/utilities/Clock/catalogs                          2                2              2              **n/a**        2              2              2              
-workbench/system/Wanderer/Catalogs                          3                **1**          3              **n/a**        **1**          **1**          **1**          
+workbench/system/Wanderer/Catalogs                          4                **1**          **3**          **n/a**        **1**          **1**          **3**          
 workbench/tools/SysExplorer/catalogs                        2                **n/a**        2              **n/a**        **n/a**        **n/a**        **n/a**        
 workbench/system/AboutAROS/catalogs                         2                **1**          2              **n/a**        **1**          **1**          2              
 workbench/tools/InstallAROS/catalogs                        2                **n/a**        2              **n/a**        **n/a**        **n/a**        **n/a**        
@@ -229,5 +229,3 @@ workbench/tools/ScreenGrabber/catalogs                      2                2  
 workbench/tools/WiMP/catalogs                               1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
 workbench/system/Wanderer/Tools/Info/catalogs               1                1              1              **n/a**        1              **n/a**        1              
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
-
-
