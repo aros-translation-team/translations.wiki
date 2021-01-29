@@ -10,7 +10,7 @@ If a catalog's version is highlighted it means:
 + n/a (catalog isn't available at all)
 + catalog has a lower version than the required version
 
-Created on UTC 2021-01-29 09:53:24.
+Created on UTC 2021-01-29 13:00:17.
 
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
 Module                                                      Required Version Catalan        Croatian       Czech          Danish         Dutch          Finnish        
@@ -231,3 +231,25 @@ workbench/system/Wanderer/Tools/Info/catalogs               1                1  
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
 
 
+========== ========
+Language   Done [%]
+========== ========
+Catalan    0.0
+Croatian   28.4
+Czech      71.6
+Danish     26.9
+Dutch      1.5
+Finnish    13.4
+French     73.1
+German     74.6
+Hungarian  10.4
+Italian    34.3
+Norwegian  73.1
+Polish     67.2
+Portuguese 22.4
+Russian    70.1
+Serbian    3.0
+Spanish    82.1
+Swedish    10.4
+Turkish    25.4
+========== ========
