@@ -10,7 +10,7 @@ If a catalog's version is highlighted it means:
 + n/a (catalog isn't available at all)
 + catalog has a lower version than the required version
 
-Created on UTC 2021-01-15 11:04:40.
+Created on UTC 2021-01-29 09:53:24.
 
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
 Module                                                      Required Version Catalan        Croatian       Czech          Danish         Dutch          Finnish        
@@ -161,23 +161,23 @@ workbench/system/Wanderer/Tools/Info/catalogs               1                1  
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
 Module                                                      Required Version Portuguese     Russian        Serbian        Spanish        Swedish        Turkish        
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
-workbench/libs/muimaster/catalogs                           1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
-arch/all-pc/acpitool/catalogs                               2                **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
+workbench/libs/muimaster/catalogs                           1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
+arch/all-pc/acpitool/catalogs                               2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
 rom/dos/catalogs                                            **n/a**          **n/a**        1              **n/a**        1              1              **n/a**        
 rom/filesys/SFS/SFSdefrag/Catalogs                          1                **n/a**        **n/a**        **n/a**        1              **n/a**        **n/a**        
 rom/hidds/pci/pcitool/catalogs                              2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
 rom/security/catalogs                                       **n/a**          1              1              **n/a**        1              **n/a**        **n/a**        
 rom/usb/trident/catalogs                                    2                **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
 workbench/c/LoadResource/catalogs                           2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
-workbench/c/R/catalogs                                      2                **n/a**        2              **n/a**        **n/a**        **n/a**        **n/a**        
+workbench/c/R/catalogs                                      2                **n/a**        2              **n/a**        **1**          **n/a**        **n/a**        
 workbench/classes/zune/aboutwindow/catalogs                 1                **n/a**        1              **n/a**        1              1              1              
 workbench/classes/zune/prefswindow/catalogs                 1                **n/a**        1              **n/a**        1              1              1              
 workbench/classes/zune/systemprefswindow/catalogs           2                **n/a**        2              **n/a**        2              **1**          2              
 workbench/devs/diskimage/device/catalogs                    **n/a**          **n/a**        **n/a**        **n/a**        1              1              1              
 workbench/devs/diskimage/zune_gui/catalogs                  **n/a**          **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
 workbench/libs/asl/catalogs                                 2                **1**          2              **n/a**        2              **1**          **1**          
-workbench/libs/identify/catalogs                            1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
-workbench/libs/identify/tools/catalogs                      1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
+workbench/libs/identify/catalogs                            1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
+workbench/libs/identify/tools/catalogs                      1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
 workbench/libs/reqtools/catalogs                            39               39             39             39             39             39             **n/a**        
 workbench/devs/AHI/AHI/translations                         **n/a**          4              4              4              4              4              **n/a**        
 workbench/devs/AHI/Device/translations                      **n/a**          4              4              4              4              4              **n/a**        
@@ -186,25 +186,25 @@ workbench/utilities/More/catalogs                           2                **1
 workbench/utilities/Installer/catalogs                      1                1              1              **n/a**        1              **n/a**        **n/a**        
 workbench/utilities/Clock/catalogs                          2                2              2              **n/a**        2              2              2              
 workbench/system/Wanderer/Catalogs                          4                **1**          **3**          **n/a**        **1**          **1**          **3**          
-workbench/tools/SysExplorer/catalogs                        2                **n/a**        2              **n/a**        **n/a**        **n/a**        **n/a**        
-workbench/system/AboutAROS/catalogs                         2                **1**          2              **n/a**        **1**          **1**          2              
-workbench/tools/InstallAROS/catalogs                        2                **n/a**        2              **n/a**        **n/a**        **n/a**        **n/a**        
+workbench/tools/SysExplorer/catalogs                        2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
+workbench/system/AboutAROS/catalogs                         2                **1**          2              **n/a**        2              **1**          2              
+workbench/tools/InstallAROS/catalogs                        2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/tools/HDToolBox/catalogs                          2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/tools/BoingIconBar/catalogs                       2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
-workbench/system/SysMon/catalogs                            1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
-workbench/tools/commodities/catalogs                        3                **1**          3              **n/a**        **1**          **1**          **n/a**        
+workbench/system/SysMon/catalogs                            1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
+workbench/tools/commodities/catalogs                        3                **1**          3              **n/a**        3              **1**          **n/a**        
 workbench/prefs/palette/catalogs                            2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
-workbench/prefs/appearance/catalogs                         2                **n/a**        2              **n/a**        **n/a**        **n/a**        **n/a**        
+workbench/prefs/appearance/catalogs                         2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/prefs/boingiconbar/catalogs                       2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/prefs/font/catalogs                               3                3              3              **n/a**        3              3              3              
 workbench/prefs/input/catalogs                              3                3              **n/a**        **n/a**        3              **n/a**        **n/a**        
 workbench/prefs/locale/catalogs                             2                **1**          2              **n/a**        2              **1**          2              
 workbench/prefs/reqtools/catalogs                           3                3              3              3              3              3              **n/a**        
-workbench/prefs/boot/catalogs                               1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
-workbench/prefs/icontrol/catalogs                           2                **1**          **1**          **n/a**        **1**          **n/a**        **n/a**        
-workbench/prefs/network/catalogs                            4                **n/a**        **1**          **n/a**        **n/a**        **n/a**        **n/a**        
+workbench/prefs/boot/catalogs                               1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
+workbench/prefs/icontrol/catalogs                           2                **1**          **1**          **n/a**        2              **n/a**        **n/a**        
+workbench/prefs/network/catalogs                            4                **n/a**        **1**          **n/a**        4              **n/a**        **n/a**        
 workbench/prefs/pointer/catalogs                            2                **n/a**        **n/a**        **n/a**        2              **n/a**        2              
-workbench/prefs/printer/catalogs                            2                **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
+workbench/prefs/printer/catalogs                            2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
 workbench/prefs/Editor/catalogs                             1                1              1              **n/a**        1              **n/a**        **n/a**        
 workbench/prefs/PSI/catalogs                                19               **n/a**        19             **n/a**        **n/a**        **n/a**        **n/a**        
 workbench/prefs/screenmode/catalogs                         2                **1**          **1**          **n/a**        2              **n/a**        **n/a**        
@@ -215,18 +215,18 @@ workbench/prefs/wanderer/catalogs                           3                **1
 workbench/prefs/Zune/catalogs                               2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/network/stacks/AROSTCP/MUI.MiamiPanel/catalogs    1                **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
 workbench/system/BHFormat/catalogs                          2                **1**          2              **n/a**        **n/a**        **n/a**        **n/a**        
-workbench/system/find/catalogs                              1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
-workbench/system/ftmanager/catalogs                         1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
-workbench/system/Snoopy/catalogs                            2                **1**          2              **n/a**        **1**          **n/a**        **n/a**        
-workbench/system/Wanderer/Tools/DiskInfo/catalogs           2                **1**          2              **n/a**        **1**          **n/a**        2              
+workbench/system/find/catalogs                              1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
+workbench/system/ftmanager/catalogs                         1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
+workbench/system/Snoopy/catalogs                            2                **1**          2              **n/a**        2              **n/a**        **n/a**        
+workbench/system/Wanderer/Tools/DiskInfo/catalogs           2                **1**          2              **n/a**        2              **n/a**        2              
 workbench/system/Wanderer/Tools/ExecuteCommand/catalogs     2                2              2              **n/a**        2              **1**          2              
-workbench/system/Wanderer/Tools/ExecuteStartup/catalogs     1                **n/a**        1              **n/a**        **n/a**        **n/a**        1              
+workbench/system/Wanderer/Tools/ExecuteStartup/catalogs     1                **n/a**        1              **n/a**        1              **n/a**        1              
 workbench/system/Wanderer/Tools/WBNewDrawer/catalogs        2                2              2              **n/a**        2              **n/a**        **n/a**        
-workbench/system/Wanderer/Tools/WBRename/catalogs           2                **1**          2              **n/a**        **1**          **n/a**        2              
+workbench/system/Wanderer/Tools/WBRename/catalogs           2                **1**          2              **n/a**        2              **n/a**        2              
 workbench/tools/Edit/catalogs                               1                1              1              **n/a**        1              **n/a**        **n/a**        
-workbench/tools/KeyShow/catalogs                            1                **n/a**        1              **n/a**        **n/a**        **n/a**        1              
+workbench/tools/KeyShow/catalogs                            1                **n/a**        1              **n/a**        1              **n/a**        1              
 workbench/tools/ScreenGrabber/catalogs                      2                2              2              **n/a**        2              **n/a**        **n/a**        
-workbench/tools/WiMP/catalogs                               1                **n/a**        1              **n/a**        **n/a**        **n/a**        **n/a**        
+workbench/tools/WiMP/catalogs                               1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
 workbench/system/Wanderer/Tools/Info/catalogs               1                1              1              **n/a**        1              **n/a**        1              
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
 
