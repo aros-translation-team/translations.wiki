@@ -10,7 +10,7 @@ If a catalog's version is highlighted it means:
 + n/a (catalog isn't available at all)
 + catalog has a lower version than the required version
 
-Created on UTC 2021-02-01 14:05:29.
+Created on UTC 2021-02-12 12:32:07.
 
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
 Module                                                      Required Version Catalan        Croatian       Czech          Danish         Dutch          Finnish        
@@ -167,7 +167,7 @@ rom/dos/catalogs                                            **n/a**          **n
 rom/filesys/SFS/SFSdefrag/Catalogs                          1                **n/a**        **n/a**        **n/a**        1              **n/a**        **n/a**        
 rom/hidds/pci/pcitool/catalogs                              2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
 rom/security/catalogs                                       **n/a**          1              1              **n/a**        1              **n/a**        **n/a**        
-rom/usb/trident/catalogs                                    2                **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        **n/a**        
+rom/usb/trident/catalogs                                    2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
 workbench/c/LoadResource/catalogs                           2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/c/R/catalogs                                      2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/classes/zune/aboutwindow/catalogs                 1                **n/a**        1              **n/a**        1              1              1              
@@ -214,7 +214,7 @@ workbench/prefs/trackdisk/catalogs                          1                1  
 workbench/prefs/wanderer/catalogs                           3                **1**          **1**          **n/a**        3              **1**          **n/a**        
 workbench/prefs/Zune/catalogs                               2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/network/stacks/AROSTCP/MUI.MiamiPanel/catalogs    1                **n/a**        **n/a**        **n/a**        1              **n/a**        **n/a**        
-workbench/system/BHFormat/catalogs                          2                **1**          2              **n/a**        **n/a**        **n/a**        **n/a**        
+workbench/system/BHFormat/catalogs                          2                **1**          2              **n/a**        2              **n/a**        **n/a**        
 workbench/system/find/catalogs                              1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
 workbench/system/ftmanager/catalogs                         1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
 workbench/system/Snoopy/catalogs                            2                **1**          2              **n/a**        2              **n/a**        **n/a**        
@@ -249,7 +249,7 @@ Polish     67.2
 Portuguese 22.4
 Russian    70.1
 Serbian    3.0
-Spanish    86.6
+Spanish    89.6
 Swedish    10.4
 Turkish    25.4
 ========== ========
