@@ -10,7 +10,7 @@ If a catalog's version is highlighted it means:
 + n/a (catalog isn't available at all)
 + catalog has a lower version than the required version
 
-Created on UTC 2021-02-12 12:32:07.
+Created on UTC 2021-02-17 17:22:17.
 
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
 Module                                                      Required Version Catalan        Croatian       Czech          Danish         Dutch          Finnish        
@@ -167,7 +167,7 @@ rom/dos/catalogs                                            **n/a**          **n
 rom/filesys/SFS/SFSdefrag/Catalogs                          1                **n/a**        **n/a**        **n/a**        1              **n/a**        **n/a**        
 rom/hidds/pci/pcitool/catalogs                              2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
 rom/security/catalogs                                       **n/a**          1              1              **n/a**        1              **n/a**        **n/a**        
-rom/usb/trident/catalogs                                    2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
+rom/usb/trident/catalogs                                    2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/c/LoadResource/catalogs                           2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/c/R/catalogs                                      2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/classes/zune/aboutwindow/catalogs                 1                **n/a**        1              **n/a**        1              1              1              
@@ -185,7 +185,7 @@ workbench/utilities/MultiView/catalogs                      2                **1
 workbench/utilities/More/catalogs                           2                **1**          2              **n/a**        2              **1**          2              
 workbench/utilities/Installer/catalogs                      1                1              1              **n/a**        1              **n/a**        **n/a**        
 workbench/utilities/Clock/catalogs                          2                2              2              **n/a**        2              2              2              
-workbench/system/Wanderer/Catalogs                          4                **1**          **3**          **n/a**        **1**          **1**          **3**          
+workbench/system/Wanderer/Catalogs                          4                **1**          4              **n/a**        **1**          **1**          **3**          
 workbench/tools/SysExplorer/catalogs                        2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/system/AboutAROS/catalogs                         2                **1**          2              **n/a**        2              **1**          2              
 workbench/tools/InstallAROS/catalogs                        2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
@@ -201,7 +201,7 @@ workbench/prefs/input/catalogs                              3                3  
 workbench/prefs/locale/catalogs                             2                **1**          2              **n/a**        2              **1**          2              
 workbench/prefs/reqtools/catalogs                           3                3              3              3              3              3              **n/a**        
 workbench/prefs/boot/catalogs                               1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
-workbench/prefs/icontrol/catalogs                           2                **1**          **1**          **n/a**        2              **n/a**        **n/a**        
+workbench/prefs/icontrol/catalogs                           2                **1**          2              **n/a**        2              **n/a**        **n/a**        
 workbench/prefs/network/catalogs                            4                **n/a**        **1**          **n/a**        4              **n/a**        **n/a**        
 workbench/prefs/pointer/catalogs                            2                **n/a**        **n/a**        **n/a**        2              **n/a**        2              
 workbench/prefs/printer/catalogs                            2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
@@ -211,7 +211,7 @@ workbench/prefs/screenmode/catalogs                         2                **1
 workbench/prefs/serial/catalogs                             1                1              1              **n/a**        1              1              **n/a**        
 workbench/prefs/time/catalogs                               1                1              1              **n/a**        1              **n/a**        1              
 workbench/prefs/trackdisk/catalogs                          1                1              1              **n/a**        1              **n/a**        1              
-workbench/prefs/wanderer/catalogs                           3                **1**          **1**          **n/a**        3              **1**          **n/a**        
+workbench/prefs/wanderer/catalogs                           3                **1**          3              **n/a**        3              **1**          **n/a**        
 workbench/prefs/Zune/catalogs                               2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/network/stacks/AROSTCP/MUI.MiamiPanel/catalogs    1                **n/a**        **n/a**        **n/a**        1              **n/a**        **n/a**        
 workbench/system/BHFormat/catalogs                          2                **1**          2              **n/a**        2              **n/a**        **n/a**        
@@ -247,7 +247,7 @@ Italian    34.3
 Norwegian  73.1
 Polish     67.2
 Portuguese 22.4
-Russian    70.1
+Russian    76.1
 Serbian    3.0
 Spanish    89.6
 Swedish    10.4
