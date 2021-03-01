@@ -10,7 +10,7 @@ If a catalog's version is highlighted it means:
 + n/a (catalog isn't available at all)
 + catalog has a lower version than the required version
 
-Created on UTC 2021-02-17 17:22:17.
+Created on UTC 2021-03-01 11:09:46.
 
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
 Module                                                      Required Version Catalan        Croatian       Czech          Danish         Dutch          Finnish        
@@ -162,7 +162,7 @@ workbench/system/Wanderer/Tools/Info/catalogs               1                1  
 Module                                                      Required Version Portuguese     Russian        Serbian        Spanish        Swedish        Turkish        
 =========================================================== ================ ============== ============== ============== ============== ============== ============== 
 workbench/libs/muimaster/catalogs                           1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
-arch/all-pc/acpitool/catalogs                               2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
+arch/all-pc/acpitool/catalogs                               2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 rom/dos/catalogs                                            **n/a**          **n/a**        1              **n/a**        1              1              **n/a**        
 rom/filesys/SFS/SFSdefrag/Catalogs                          1                **n/a**        **n/a**        **n/a**        1              **n/a**        **n/a**        
 rom/hidds/pci/pcitool/catalogs                              2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
@@ -193,21 +193,21 @@ workbench/tools/HDToolBox/catalogs                          2                **n
 workbench/tools/BoingIconBar/catalogs                       2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/system/SysMon/catalogs                            1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
 workbench/tools/commodities/catalogs                        3                **1**          3              **n/a**        3              **1**          **n/a**        
-workbench/prefs/palette/catalogs                            2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
+workbench/prefs/palette/catalogs                            2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/prefs/appearance/catalogs                         2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/prefs/boingiconbar/catalogs                       2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/prefs/font/catalogs                               3                3              3              **n/a**        3              3              3              
-workbench/prefs/input/catalogs                              3                3              **n/a**        **n/a**        3              **n/a**        **n/a**        
+workbench/prefs/input/catalogs                              3                3              3              **n/a**        3              **n/a**        **n/a**        
 workbench/prefs/locale/catalogs                             2                **1**          2              **n/a**        2              **1**          2              
 workbench/prefs/reqtools/catalogs                           3                3              3              3              3              3              **n/a**        
 workbench/prefs/boot/catalogs                               1                **n/a**        1              **n/a**        1              **n/a**        **n/a**        
 workbench/prefs/icontrol/catalogs                           2                **1**          2              **n/a**        2              **n/a**        **n/a**        
-workbench/prefs/network/catalogs                            4                **n/a**        **1**          **n/a**        4              **n/a**        **n/a**        
-workbench/prefs/pointer/catalogs                            2                **n/a**        **n/a**        **n/a**        2              **n/a**        2              
-workbench/prefs/printer/catalogs                            2                **n/a**        **n/a**        **n/a**        2              **n/a**        **n/a**        
+workbench/prefs/network/catalogs                            4                **n/a**        4              **n/a**        4              **n/a**        **n/a**        
+workbench/prefs/pointer/catalogs                            2                **n/a**        2              **n/a**        2              **n/a**        2              
+workbench/prefs/printer/catalogs                            2                **n/a**        2              **n/a**        2              **n/a**        **n/a**        
 workbench/prefs/Editor/catalogs                             1                1              1              **n/a**        1              **n/a**        **n/a**        
 workbench/prefs/PSI/catalogs                                19               **n/a**        19             **n/a**        19             **n/a**        **n/a**        
-workbench/prefs/screenmode/catalogs                         2                **1**          **1**          **n/a**        2              **n/a**        **n/a**        
+workbench/prefs/screenmode/catalogs                         2                **1**          2              **n/a**        2              **n/a**        **n/a**        
 workbench/prefs/serial/catalogs                             1                1              1              **n/a**        1              1              **n/a**        
 workbench/prefs/time/catalogs                               1                1              1              **n/a**        1              **n/a**        1              
 workbench/prefs/trackdisk/catalogs                          1                1              1              **n/a**        1              **n/a**        1              
@@ -247,7 +247,7 @@ Italian    34.3
 Norwegian  73.1
 Polish     67.2
 Portuguese 22.4
-Russian    76.1
+Russian    86.6
 Serbian    3.0
 Spanish    89.6
 Swedish    10.4
